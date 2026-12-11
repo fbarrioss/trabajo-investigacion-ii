@@ -22,6 +22,9 @@ ENV/
 cache/
 *.log
 
+# ── Runtime que generan los notebooks al ejecutarse ──
+eym_v94_rc3_runtime/
+
 # ── Dashboard generado (se builda con build_dashboard.py) ──
 dashboard/index.html
 dashboard/*.png
