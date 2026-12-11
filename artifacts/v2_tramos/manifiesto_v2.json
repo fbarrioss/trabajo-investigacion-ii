@@ -1,0 +1,43 @@
+{
+  "generado": "2026-12-11T15:08:50",
+  "fuente": "rutas_entregables.zip",
+  "sha256_fuente": "0e64fa4e99d5b469029648c22dda5baa9a72f9af099ed6e542e87eb9b58d3ebe",
+  "corte_datos": "no informada en version_red",
+  "version_red": "RED_ORIGINAL_1",
+  "tablas": {
+    "version_red": 1,
+    "nodo_vial": 18167,
+    "tramo_vial": 33717,
+    "plan_ruta": 5000,
+    "plan_ruta_parada": 19820,
+    "plan_ruta_tramo": 3208460
+  },
+  "red": {
+    "nodos": 18167,
+    "tramos": 33717,
+    "km": 22079.6,
+    "componentes_debiles": 1,
+    "nodos_sin_salida": 274
+  },
+  "planes": {
+    "viajes": 500,
+    "candidatos": 5000,
+    "planes_por_viaje": 10
+  },
+  "alternativas": {
+    "jaccard_mediana": 0.907,
+    "pct_dominados": 86.76,
+    "delta_km_mediana": 4.468
+  },
+  "integridad": {
+    "FK plan_ruta_tramo → plan_ruta": 0,
+    "FK plan_ruta_parada → plan_ruta": 0,
+    "Secuencia 1..n en plan_ruta_tramo": 0,
+    "Secuencia 1..n en plan_ruta_parada": 0,
+    "|distancia_plan − Σ km tramos| > 0,01 km": 0
+  },
+  "cobertura": {
+    "tramos_pct": 30.57,
+    "km_pct": 27.87
+  }
+}

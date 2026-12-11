@@ -1,0 +1,12 @@
+brecha,evidencia medida,severidad,bloquea
+Sin tiempos por tramo en el plan,`entrada_estimada` y `salida_estimada` vacías al 100 %,Alta,"Recompensa temporal, ventanas de entrega, jornada"
+Sin costo por tramo en el plan,`costo_estimado` vacío al 100 %,Alta,"Costo parcial por política, comparación económica"
+Sin ventanas evaluadas,`plan_ruta_parada.cumple_ventana_prevista` vacío al 100 %,Alta,"Indicador de servicio, cumplimiento por escenario"
+Riesgo vial sin dato,`riesgo_vial` vacío en 33 717 tramos (0 %),Alta,"Recompensa de seguridad, penalización de ruta peligrosa"
+Restricciones físicas incompletas,carriles 0 % · superficie 0 % · pendiente 0 % · ancho 0 %,Media,Filtro de viabilidad para camión pesado
+Alternativas poco diversas,"Jaccard mediano 0,907 entre las 10 rutas del viaje",Media,El espacio de acción A03 aporta poca diferenciación real
+Menú ineficiente,"86,8 % de los planes candidatos son dominados",Media,Sesgo del agente hacia candidatos ya peores
+Tres espacios de ID sin puente formal,"Mapeo por par de nodos cubre 59,4 % del dataset previo",Alta,Reutilización de las alternativas Valhalla ya calculadas
+Cobertura parcial de la red,"30,6 % de los tramos usados por los 500 viajes",Baja,Generalización a rutas no vistas
+Fondos de saco,274 nodos sin arista de salida · 609 componentes fuertes,Media,Tramos sin alternativa topológica real
+Sin tabla `ruta_candidata` en el zip,Las alternativas existen solo como 10 planes por viaje,Baja,Trazabilidad de la alternativa a nivel de tramo individual

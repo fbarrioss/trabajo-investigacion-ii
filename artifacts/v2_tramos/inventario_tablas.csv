@@ -1,0 +1,7 @@
+tabla,filas,columnas,% del total
+version_red,1,9,0.0
+nodo_vial,18167,11,0.55
+tramo_vial,33717,19,1.03
+plan_ruta,5000,10,0.15
+plan_ruta_parada,19820,7,0.6
+plan_ruta_tramo,3208460,7,97.67

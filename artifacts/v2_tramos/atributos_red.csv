@@ -1,0 +1,14 @@
+atributo,llenos,%,uso en el MARL
+distancia_km,33717,100.0,costo/distancia
+tiempo_base_min,33717,100.0,tiempo base
+velocidad_base,33717,100.0,tiempo base
+tipo_via,33717,100.0,tipo de vía
+geometria,33717,100.0,trazado
+nombre,27415,81.3,referencia
+carriles,0,0.0,capacidad
+superficie,0,0.0,velocidad real
+pendiente_pct,0,0.0,consumo
+peso_max_kg,47,0.1,restricción física
+alto_max_m,605,1.8,restricción física
+ancho_max_m,0,0.0,restricción física
+riesgo_vial,0,0.0,recompensa de seguridad

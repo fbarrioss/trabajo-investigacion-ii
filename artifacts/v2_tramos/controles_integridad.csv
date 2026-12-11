@@ -1,0 +1,6 @@
+control,fallos,interpretación,estado
+FK plan_ruta_tramo → plan_ruta,0,planes huérfanos,OK
+FK plan_ruta_parada → plan_ruta,0,planes huérfanos,OK
+Secuencia 1..n en plan_ruta_tramo,0,planes mal numerados,OK
+Secuencia 1..n en plan_ruta_parada,0,planes mal numerados,OK
+"|distancia_plan − Σ km tramos| > 0,01 km",0,planes inconsistentes,OK
