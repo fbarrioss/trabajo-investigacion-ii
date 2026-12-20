@@ -50,3 +50,6 @@ Thumbs.db
 
 # ── Sistema WorkBuddy ──
 .workbuddy-ai/
+
+# Extracción local del entregable de rutas (el .zip versionado basta)
+data/rutas_entregables/
