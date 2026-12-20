@@ -28,6 +28,7 @@ from v2_module_patches import (  # noqa: E402
     CELL_EDIT_31,
     CELL_EDIT_39,
     CELL_EDIT_11B,
+    CELL_EDIT_740_TITLE,
     CELL_27_NEW,
 )
 
@@ -151,6 +152,8 @@ def build():
                f'CELL_EDIT_11 (celda {ient} · {TENT})')
     apply_edit(nb.cells, iexp, CELL_EDIT_31[0], CELL_EDIT_31[1],
                f'CELL_EDIT_31 (celda {iexp} · {TEXP})')
+    apply_edit(nb.cells, iexp, CELL_EDIT_740_TITLE[0], CELL_EDIT_740_TITLE[1],
+               f'CELL_EDIT_740_TITLE (celda {iexp} · {TEXP})')
     set_source(nb.cells[ireg], CELL_27_NEW.rstrip('\n') + '\n')
     ictrl = find_one(nb, lambda c: c.cell_type == 'code' and 'Escenarios y controles del entorno' in cell_src(c), 'controles')
     apply_edit(nb.cells, ictrl, CELL_EDIT_39[0], CELL_EDIT_39[1], 'CELL_EDIT_39 (controles)')

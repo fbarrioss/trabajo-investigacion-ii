@@ -137,6 +137,13 @@ CELL_EDIT_39 = (
  """print(f"Integración con la red real: {int(ver_df.determinista.sum())}/{len(ver_df)} realizaciones reproducidas de forma determinista")"""
 )
 
+# Celda del experimento 7.40: el marcador '@title Ejecutar FIJA…' quedó inline al fusionar
+# canelas del notebook original; la ejecución FIJA real ocurre en la celda 16C (RC1).
+CELL_EDIT_740_TITLE = (
+ "    # @title Ejecutar FIJA y visualizar resultados",
+ "    # @title 07A · Preparar el experimento 7.40 y la comparación cooperativa RC1"
+)
+
 # Celda 27 (regresión contra la etapa 7.29 sobre la red demo) se reemplaza por completo.
 CELL_27_NEW = '''# @title Verificación de integración con la red real (sustituye la regresión demo 7.29)
 # La regresión contra resultados_sensibilidad_train.csv correspondía a la red demo
