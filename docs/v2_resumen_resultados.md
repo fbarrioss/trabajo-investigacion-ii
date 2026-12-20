@@ -1,6 +1,6 @@
 # Cierre V2 — Resumen de resultados (red vial real)
 
-Corrida: `eym_v94_rc3_runtime/resultados/fb2b10335c28edaa/RC2_cooperativo_16d232e19564_20261220T154005623676/`
+Corrida: `eym_v94_rc3_runtime/resultados/fb2b10335c28edaa/RC2_cooperativo_16d232e19564_20261220T184930647848/` (o el directorio `RC2_cooperativo_*` más reciente de esa carpeta; las métricas son idénticas entre corridas por determinismo)
 (seed 42, escenarios de evaluación `E73-TRAIN-013`…`E73-TRAIN-017`, red OSM real de `rutas_entregables.zip`: 18 167 nodos / 33 717 tramos).
 Gráficos asociados en `docs/v2_resultados/`.
 
